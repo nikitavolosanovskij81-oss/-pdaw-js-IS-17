@@ -1,47 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dealul Viilor Winery</title>
+    <title>Vinăria Dealul Viilor</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="container">
         <div id="form-block">
-            <h1>🍷 Dealul Viilor Winery</h1>
-            <p class="subtitle">Sign up for the tasting</p>
+            <h1>🍷 Vinăria Dealul Viilor</h1>
+            <p class="subtitle">Înscrie-te la degustare</p>
 
             <form id="reg-form" novalidate>
                 <div class="field-group">
-                    <label for="name">Name</label>
+                    <label for="name">Nume</label>
                     <input type="text" id="name">
-                    <p class="error-msg" id="err-name">Name must be at least 3 letters long.</p>
+                    <p class="error-msg" id="err-name">Numele trebuie să aibă cel puțin 3 litere.</p>
                 </div>
 
                 <div class="field-group">
-                    <label for="age">Age</label>
+                    <label for="age">Vârstă</label>
                     <input type="text" id="age">
-                    <p class="error-msg" id="err-age">Tasting is only for people over 18.</p>
+                    <p class="error-msg" id="err-age">Degustarea este doar pentru persoanele cu vârsta de 18 ani sau mai mult.</p>
                 </div>
 
                 <div class="field-group">
                     <label for="email">Email</label>
                     <input type="text" id="email">
-                    <p class="error-msg" id="err-email">Email address must contain @.</p>
+                    <p class="error-msg" id="err-email">Adresa de email trebuie să conțină @.</p>
                 </div>
 
                 <div class="checkbox-group">
                     <input type="checkbox" id="agree">
-                    <label for="agree">I agree to the rules</label>
+                    <label for="agree">Sunt de acord cu regulile</label>
                 </div>
 
-                <button type="submit" id="btn-submit" class="btn-disabled">Register</button>
+                <button type="submit" id="btn-submit" class="btn-disabled">Înscrie-mă</button>
             </form>
         </div>
 
         <div id="success-block">
-            <h2>🥂 You're on the list!</h2>
+            <h2>🥂 Ești pe listă!</h2>
             <p id="success-text"></p>
         </div>
     </div>
